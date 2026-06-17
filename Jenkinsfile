@@ -10,7 +10,7 @@ pipeline {
         stage('Checkout') {
             steps {
                 git branch: 'master',
-                    url: 'https://github.com/<your-github-username>/MyMavenGuavaApp.git'
+                    url: 'https://github.com/siddhantdotexe/dev4.git'
             }
         }
 
